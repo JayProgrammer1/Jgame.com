@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Arena PvP — Space Shooter</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="top-left">
+      <input id="nameInput" placeholder="Write your name" maxlength="16">
+      <button id="setNameBtn">Set</button>
+    </div>
+    <div id="leaderboard"></div>
+    <meta name="ngrok-skip-browser-warning" content="true">
+
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- Mobile controls -->
+  <div id="mobileControls">
+    <div id="joystick">
+      <div id="joyInner"></div>
+    </div>
+    <button id="shootBtn">FIRE</button>
+  </div>
+
+  <div id="help">Space shotter game</div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

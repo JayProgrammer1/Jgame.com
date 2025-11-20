@@ -1,0 +1,21 @@
+/* style.css */
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#ddd;font-family:Inter,Arial,Helvetica,sans-serif;overflow:hidden}
+#gameCanvas{display:block;width:100vw;height:100vh;background:radial-gradient(circle at 20% 10%, #021, #000)}
+#ui{position:fixed;left:10px;top:10px;z-index:30}
+#top-left{display:flex;gap:8px;align-items:center}
+#nameInput{padding:6px;border-radius:6px;border:1px solid #333;background:#111;color:#fff}
+#setNameBtn{padding:6px 8px;border-radius:6px;border:none;background:#09f;color:#000;cursor:pointer}
+#leaderboard{position:fixed;right:14px;top:12px;width:220px;background:rgba(0,0,0,0.55);padding:10px;border-radius:8px;border:1px solid #0af;z-index:30}
+#leaderboard h3{margin:0 0 6px 0;color:#0ff}
+#help{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;background:rgba(0,0,0,0.45);padding:6px 12px;border-radius:10px;z-index:30}
+
+/* Mobile controls */
+#mobileControls{position:fixed;left:0;bottom:0;right:0;height:160px;pointer-events:none}
+#joystick{position:fixed;left:18px;bottom:18px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,0.06);border:2px solid rgba(255,255,255,0.12);pointer-events:auto;touch-action:none}
+#joyInner{position:absolute;left:35px;top:35px;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,0.9)}
+#shootBtn{position:fixed;right:16px;bottom:28px;width:110px;height:110px;border-radius:50%;background:linear-gradient(180deg,#ff5e5e,#ff0000);border:3px solid #fff;color:#fff;font-weight:700;font-size:16px;pointer-events:auto;opacity:0.95}
+@media (min-width:900px){
+  /* hide mobile controls on large screens */
+  #mobileControls{display:none}
+}
